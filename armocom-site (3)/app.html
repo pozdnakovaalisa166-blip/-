@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявки — Армоком</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<header><div class="wrap bar"><a href="index.html"><img class="logo" src="img/logo.png" alt="Армоком"></a><nav><a href="about.html">о нас</a><a href="about.html">о производстве</a><a href="buy.html">купить</a><a href="app.html">заявки</a></nav></div></header>
+<main><div class="wrap app">
+<h1>Заявки на продукцию</h1>
+<form id="auth" novalidate>
+<input id="regname" placeholder="Ваше имя" hidden>
+<input id="login" placeholder="Логин" autocomplete="username">
+<input id="pass" type="password" placeholder="Пароль">
+<input id="pass2" type="password" placeholder="Повторите пароль" hidden>
+<button id="enter">Войти</button>
+<button type="button" id="mode">Регистрация</button>
+</form>
+<p id="who"><span></span> <button id="logout">Выйти</button></p>
+<p id="msg" role="alert"></p>
+<div id="content">
+<form id="form" novalidate>
+<label>Товар <select id="product"></select></label>
+<label>Количество <input id="qty" type="number"></label>
+<label>Комментарий <input id="comment"></label>
+<button id="submit">Создать заявку</button>
+</form>
+<div class="tools"><input id="search" placeholder="Поиск"><select id="filter"></select><select id="sort"><option value="date">Сначала новые</option><option value="qty">По количеству</option></select></div>
+<div class="scroll"><table><thead><tr><th>№</th><th>Дата</th><th>Клиент</th><th>Товар</th><th>Кол-во</th><th>Комментарий</th><th>Статус</th><th>Действия</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Сводка</h2><ul id="report"></ul>
+<section id="admin"><h2>Товары</h2><input id="name" placeholder="Новый товар"> <button id="add">Добавить</button><ul id="products"></ul><button id="reset">Сбросить данные</button></section>
+</div>
+</div></main>
+<footer><address class="wrap">Адрес:<br>141371, Московская область,<br>г. Хотьково ул. Михеенко д. 28<br>Режим работы:<br>ПН–ПТ: 8:00-17:00 [MSK]<br>СБ, ВС: выходной<br>Секретарь:<br>+7 (495) 993-00-64<br><a href="mailto:secretary@armocom.ru">secretary@armocom.ru</a><br>Отдел сбыта:<br>+7 (499) 674-00-95 доб. 214<br><a href="mailto:market@armocom.ru">market@armocom.ru</a><br>Отдел снабжения:<br>+7 (499) 674-00-95 доб. 184<br><a href="mailto:snab@armocom.ru">snab@armocom.ru</a></address></footer>
+<script src="db.js"></script>
+<script src="app.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
